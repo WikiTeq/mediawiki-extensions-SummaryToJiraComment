@@ -4,7 +4,6 @@
 		"Ashley Solomon",
 		"WikiTeq"
 	],
-	"url": "https://www.mediawiki.org/wiki/Extension:SummaryToJiraComment",
 	"descriptionmsg": "summarytojiracomment-desc",
 	"license-name": "GPL-2.0-or-later",
 	"type": "other",
